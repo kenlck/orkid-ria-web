@@ -16,6 +16,17 @@ export default function Footer() {
           <p className="mt-4 text-sm">
             &copy; {year} {restaurant.shortName}. Crafted for discovery.
           </p>
+          <p className="mt-2 text-sm text-[var(--sea-ink-soft)]/80">
+            This website is empowered by{' '}
+            <a
+              href="https://langkawi.app"
+              target="_blank"
+              rel="noreferrer noopener"
+              className="underline hover:text-[var(--sea-ink)]"
+            >
+              Langkawi.app
+            </a>
+          </p>
         </div>
 
         <div>

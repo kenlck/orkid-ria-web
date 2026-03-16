@@ -14,20 +14,14 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-[var(--line)] bg-[var(--header-bg)] px-4 backdrop-blur-xl">
       <nav className="page-wrap flex flex-wrap items-center gap-x-3 gap-y-3 py-3 sm:py-4">
         <h2 className="m-0 flex-shrink-0 text-base font-semibold tracking-tight">
-          <Link
-            to="/"
-            className="inline-flex items-center gap-3 rounded-full border border-[var(--chip-line)] bg-[var(--chip-bg)] px-3 py-1.5 text-[var(--sea-ink)] no-underline shadow-[0_12px_28px_rgba(53,22,35,0.12)] sm:px-4 sm:py-2"
-          >
-            <span className="flex h-9 w-9 items-center justify-center rounded-full border border-[rgba(255,255,255,0.36)] bg-[linear-gradient(145deg,var(--orchid),var(--lagoon))] text-[0.72rem] font-bold uppercase tracking-[0.16em] text-white">
-              OR
-            </span>
-            <span>
-              <span className="block text-[0.62rem] font-semibold tracking-[0.28em] text-[var(--kicker)] uppercase">
-                Langkawi
-              </span>
-              <span className="block text-sm font-semibold sm:text-base">
-                {restaurant.shortName}
-              </span>
+          <Link to="/" className="inline-flex items-center gap-3 text-[var(--sea-ink)] no-underline">
+            <img
+              src="/image/Orkid%20Ria%20Logo.png"
+              alt="Orkid Ria"
+              className="h-10 w-auto sm:h-12"
+            />
+            <span className="font-semibold tracking-tight sm:text-lg text-[rgba(33,33,33,1)]">
+              Orkid Ria Langkawi
             </span>
           </Link>
         </h2>
